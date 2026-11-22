@@ -1,3 +1,7 @@
+Direct download latest
+
+Windows 10/11  :  https://github.com/finnuen/ClearMD/releases/latest/download/ClearMD.exe
+
 # ClearMD v1.0
 
 **Lossless metadata stripper for Windows.** Add files or folders, click one button, and ClearMD removes the
